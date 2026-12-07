@@ -1,10 +1,13 @@
 House Price Prediction
+-----
 
 Project Overview
 
 This project predicts house prices using Machine Learning. Users can enter house details such as area, number of bedrooms, bathrooms, and other features in a Streamlit web application and view the predicted house price.
 
 The system uses a trained Machine Learning model to estimate house prices based on the given input values.
+
+----
 
 Technologies Used
 
@@ -16,12 +19,16 @@ Technologies Used
 - Machine Learning
 - Linear Regression
 
+-----
+
 Project Files
 
 - "app.py" — Streamlit web application
 - "house.csv" — Dataset
 - "model.pkl" — Trained Machine Learning model
 - "requirements.txt" — Required Python libraries
+
+------
 
 How to Run
 
@@ -40,9 +47,13 @@ Step 3: Predict House Price
 3. Click the Predict button.
 4. View the predicted house price.
 
+-----
+
 Project Objective
 
 The main objective of this project is to estimate house prices using Machine Learning techniques and provide a simple, user-friendly web application for price prediction.
+
+-----
 
 Conclusion
 
